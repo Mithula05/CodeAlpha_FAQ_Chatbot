@@ -25,3 +25,4 @@ The chatbot matches user queries with predefined FAQs using **TF-IDF vectorizati
 ---
 
 ## 📂 Project Structure
+# CodeAlpha_FAQ_Chatbot
